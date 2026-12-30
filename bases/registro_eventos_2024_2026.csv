@@ -1,0 +1,16 @@
+﻿data_inicio;data_fim;evento;tipo;conhecido_em_dez_2025;observacao
+11/03/2024;15/03/2024;Semana do Consumidor;campanha;sim;volume acima do normal
+12/03/2024;12/03/2024;Site fora do ar;incidente;não;dia atípico
+06/05/2024;10/05/2024;Campanha Dia das Mães;campanha;sim;volume acima do normal
+29/11/2024;04/12/2024;Black Friday e pós-venda;campanha;sim;volume acima do normal
+10/03/2025;14/03/2025;Semana do Consumidor;campanha;sim;volume acima do normal
+05/05/2025;09/05/2025;Campanha Dia das Mães;campanha;sim;volume acima do normal
+21/07/2025;25/07/2025;Atraso da transportadora;incidente;não;semana atípica
+16/09/2025;16/09/2025;Falha na telefonia;incidente;não;chamadas não registradas
+28/11/2025;03/12/2025;Black Friday e pós-venda;campanha;sim;volume acima do normal
+09/03/2026;13/03/2026;Semana do Consumidor;campanha;sim;volume acima do normal
+06/04/2026;31/12/2026;Lançamento do chatbot;mudança;sim;estimativa do negócio: -6% no volume e +20s no TMO
+04/05/2026;08/05/2026;Campanha Dia das Mães;campanha;sim;volume acima do normal
+14/07/2026;15/07/2026;Falha no meio de pagamento;incidente;não;dias atípicos
+14/09/2026;18/09/2026;Aniversário da loja (primeira edição);campanha;sim;estimativa do negócio: +20% no volume
+27/11/2026;02/12/2026;Black Friday e pós-venda;campanha;sim;volume acima do normal
